@@ -1,4 +1,4 @@
-# Initial Requirements
+
 
 This repo will contain both the front-end and the api.
 
