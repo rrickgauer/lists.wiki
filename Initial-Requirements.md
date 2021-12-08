@@ -46,7 +46,9 @@ I'm thinking that the first approach might be better since you can get multiple 
 
 To do a batch item rank update, you could do a `PATCH` request to either `lists/:list_id` or `/items` with the partial `item_id` and `rank` fields in the request. Patch is good for this because in these type of requests you only need to provide a partial resource (the item's id and rank).
 
+## Database
 
+The primary keys for lists and items should both be GUID's.
 
 
 
