@@ -50,6 +50,33 @@ To do a batch item rank update, you could do a `PATCH` request to either `lists/
 
 The primary keys for lists and items should both be GUID's.
 
+### Tables
+
+**Users**
+
+* id
+* email
+* password
+* created_on
+
+**Lists**
+
+* id
+* name
+* created_on
+* user_id
+
+**Items**
+
+* id
+* content
+* created_on
+* modified_on
+* rank
+* list_id
+* completed
+
+
 
 
 
